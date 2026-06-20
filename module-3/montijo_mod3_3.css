@@ -139,16 +139,14 @@ ol, ul {
     width: 100%;
     margin-top: 60%;
     margin-bottom: 20px;
-    /* Clearfix or block behavior to ensure float works cleanly */
     display: inline-block; 
 }
 
 
 .bottom-box a {
     float: right;
-    text-decoration: none; /* Removes default underline until hover */
+    text-decoration: none;
 }
-
 
 .bottom-box a:hover {
     text-decoration: underline;

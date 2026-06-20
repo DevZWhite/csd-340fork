@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<!--Maddison Montijo | Assignment 2.2--> 
+<!--Maddison Montijo | Assignment 2.2-->
+<!--cleaned file directory as file paths for images and pagesw ere being pull from local directories
+try the following when referencing links from local directories.
+../module/filename.xml pulls from root where as C:/csd/csd340/module-4/montijo..... pulls from a 
+specified location. files in the same file head do not need to be specified for example-->
 
 <html lang="en">
 <head>
     <title>Maddison Montijo CSD 340 Landing Page</title>
-    
-    <link rel="stylesheet" href ="C:/csd/csd-340/site.css/mystyle.css">
+     <!--files in the same file head do not need to be specified for example-->
+     <!--
+     <link rel="stylesheet" href="site.css wont break over pathing 
+     <link rel="stylesheet" href ="C:/csd/csd-340/site.css/mystyle.css"> will break over pathing
+     this is mostly the issue here that you had, just keep an eye on where you pull your ref data from and it'll
+     be cake.
+     -->
+    <link rel="stylesheet" href ="site.css">
     
     <meta name = "description" 
         content = "a webpage on web development">
@@ -34,14 +44,15 @@
         <hr>
         <h3>Module Assignments</h3>
         <ul>
-            <li><a href = "https://333artist.github.io/csd-340/module-1/montijo_Mod1_3.html">Assignment 1.3</a></li>
-            <li><a href = ./333artist.github.io/csd-340/module-2/montijo_Mod2_2_340>Assignment 2.2</a></li>
-            <li><a href = https:\\333artist.github.io\csd-340\montijo_Mod1_3.html>Assignment 3.3</a></li>
+            <li><a href = "module-1/montijo_mod1_3.html">Assignment 1.3</a></li>
+            <li><a href = "module-2/montijo_mod2_2.html">Assignment 2.2</a></li>
+            <li><a href = "module-3/montijo_mod3_3.html">Assignment 3.3</a></li>
+            <li><a href = "module-4/montijo_mod4_2.html">Assignment 4.2</a></li>
         </ul>
         <h3>Projects</h3>
         <ul>
-            <li>bioSite Project Home Page</li>
-            <li>Final Exam</li>
+            <li><a href="BioSite_Project_Home_Page.html">BioSite Project Home Page</a></li>
+            <li><a href="Final_Exam.html">Final Exam</a></li>
         </ul>
         <h4>Important Links</h4>
         <ul>
